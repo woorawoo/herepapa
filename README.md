@@ -3,6 +3,8 @@
 `@herepapa`의 대표 링크(Link-in-bio) 허브 페이지입니다.
 
 - 블로그: https://blog.naver.com/here_papa
+- 유튜브: https://www.youtube.com/@fatherepapa
+- 인스타그램: https://www.instagram.com/herepapa_/
 - 포트폴리오: https://trail-portfolio-1111-698a.vercel.app/
 - 피클(Pickle) AI 비서 초대: https://pickle.com/i/HGXCJJPV
 - 협업·자문 문의: woorawoo@naver.com
